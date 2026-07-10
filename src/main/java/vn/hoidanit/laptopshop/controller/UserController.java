@@ -12,8 +12,9 @@ public class UserController {
 
     private UserService userService;
 
-public UserController(UserService userService) {
-this.userService = userService;
+    public UserController(UserService userService) {
+        this.userService = userService;
+    }
 
     @RequestMapping("/")
     public String getHomePage() {
@@ -23,6 +24,7 @@ this.userService = userService;
 
 // @RestController
 // public class UserController {
+// DI
 
 // private UserService userService;
 
