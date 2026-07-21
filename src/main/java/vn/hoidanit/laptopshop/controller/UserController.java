@@ -27,6 +27,13 @@ public class UserController {
         return "hello";
     }
 
+    @RequestMapping("/admin/user")
+    public String getCreateUserPage(Model model) {
+        String test = this.userService.handleHello();
+        model.addAttribute("eric", test);
+        return "/admin/user/create";
+    }
+
 }
 
 // @RestController
